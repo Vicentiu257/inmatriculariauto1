@@ -1,0 +1,562 @@
+{
+"CIF/Cod SIRUTA organ fiscal vanzator": [
+113.57,
+211.33,
+777.36
+],
+"Adresa organ fiscal vanzator1": [
+68.24,
+210.97,
+765.84
+],
+"Adresa organ fiscal vanzator2": [
+34.8,
+214.93,
+754.32
+],
+"Tel organ fiscal vanzator": [
+56.0,
+125.73,
+742.78
+],
+"Fax organ fiscal vanzator": [
+148.4,
+215.84,
+742.78
+],
+"E-mail organ fiscal vanzator": [
+67.19,
+212.29,
+731.26
+],
+"Nr REMTII organ fiscal vanzator": [
+90.04,
+134.98,
+719.86
+],
+"Data REMTII organ fiscal vanzator": [
+142.66,
+209.99,
+719.86
+],
+"Rol nr organ fiscal vanzator": [
+65.0,
+209.68,
+708.34
+],
+"Prenume organ fiscal vanzator": [
+430.12,
+557.36,
+754.68
+],
+"Nume organ fiscal vanzator": [
+424.02,
+556.26,
+743.14
+],
+"Functie organ fiscal vanzator": [
+424.85,
+557.09,
+731.62
+],
+"Nume/denumire vanzator": [
+365.81,
+545.96,
+670.9
+],
+"Tara vanzator": [
+159.01,
+228.94,
+659.5
+],
+"Judet vanzator": [
+269.28,
+354.16,
+659.5
+],
+"CP vanzator": [
+417.35,
+448.0,
+659.5
+],
+"Municipiu/oras/comuna vanzator": [
+34.8,
+182.42,
+647.98
+],
+"Sat/sector vanzator": [
+246.62,
+381.25,
+647.98
+],
+"Str vanzator": [
+404.76,
+557.88,
+647.98
+],
+"Nr vanzator": [
+47.5,
+75.09,
+636.46
+],
+"Bl vanzator": [
+91.82,
+124.43,
+636.46
+],
+"Sc vanzator": [
+141.49,
+163.95,
+636.46
+],
+"Et vanzator": [
+180.04,
+197.59,
+636.46
+],
+"Ap vanzator": [
+215.83,
+235.78,
+636.46
+],
+"Serie CI vanzator": [
+417.67,
+440.25,
+636.46
+],
+"Nr CI vanzator": [
+450.46,
+502.82,
+636.46
+],
+"CNP/CIF vanzator": [
+34.8,
+174.93,
+624.94
+],
+"Tel/Fax vanzator": [
+214.06,
+294.25,
+624.94
+],
+"E-mail vanzator": [
+330.9,
+470.56,
+624.94
+],
+"Tara fiscala vanzator": [
+73.58,
+136.3,
+613.42
+],
+"Judet fiscal vanzator": [
+176.45,
+316.72,
+613.42
+],
+"CP fiscal vanzator": [
+380.19,
+447.88,
+613.42
+],
+"Municipiu/oras/comuna fiscal vanzator": [
+34.8,
+182.42,
+601.9
+],
+"Sat/sector fiscal vanzator": [
+246.59,
+381.23,
+601.9
+],
+"Str fiscala vanzator": [
+404.74,
+557.85,
+601.9
+],
+"Nr fiscal vanzator": [
+49.41,
+76.89,
+590.5
+],
+"Bl fiscal vanzator": [
+97.57,
+130.07,
+590.5
+],
+"Sc fiscal vanzator": [
+151.07,
+173.53,
+590.5
+],
+"Et fiscal vanzator": [
+193.44,
+210.88,
+590.5
+],
+"Ap fiscal vanzator": [
+232.95,
+252.9,
+590.5
+],
+"Reprezentant vanzator": [
+335.74,
+493.38,
+590.5
+],
+"Serie CI reprezentant vanzator": [
+154.72,
+174.67,
+578.98
+],
+"Nr CI reprezentant vanzator": [
+190.72,
+233.04,
+578.98
+],
+"CNP reprezentant vanzator": [
+293.45,
+414.18,
+578.98
+],
+"Tel/Fax reprezentant vanzator": [
+452.56,
+557.4,
+578.98
+],
+"E-mail reprezentant vanzator": [
+65.5,
+228.26,
+567.43
+],
+"Calitate reprezentant vanzator": [
+286.77,
+557.01,
+567.43
+],
+"Nume/denumire cumparator": [
+364.15,
+544.39,
+543.31
+],
+"Tara cumparator": [
+159.01,
+228.94,
+531.79
+],
+"Judet cumparator": [
+268.88,
+353.76,
+531.79
+],
+"CP cumparator": [
+416.96,
+448.0,
+531.79
+],
+"Municipiu/oras/comuna cumparator": [
+34.8,
+182.42,
+520.27
+],
+"Sat/sector cumparator": [
+246.59,
+381.23,
+520.27
+],
+"Str cumparator": [
+404.74,
+557.85,
+520.27
+],
+"Nr cumparator": [
+47.5,
+75.09,
+508.87
+],
+"Bl cumparator": [
+91.82,
+124.43,
+508.87
+],
+"Sc cumparator": [
+141.49,
+163.95,
+508.87
+],
+"Et cumparator": [
+180.04,
+197.59,
+508.87
+],
+"Ap cumparator": [
+215.83,
+235.78,
+508.87
+],
+"Serie CI cumparator": [
+417.44,
+440.02,
+508.87
+],
+"Nr CI cumparator": [
+450.23,
+502.59,
+508.87
+],
+"CNP/CIF cumparator": [
+34.8,
+174.93,
+497.35
+],
+"Tel/Fax cumparator": [
+214.06,
+294.25,
+497.35
+],
+"E-mail cumparator": [
+330.9,
+471.02,
+497.35
+],
+"Tara fiscala cumparator": [
+73.54,
+136.3,
+485.83
+],
+"Judet fiscal cumparator": [
+176.36,
+316.72,
+485.83
+],
+"CP fiscal cumparator": [
+380.18,
+447.88,
+485.83
+],
+"Municipiu/oras/comuna fiscal cumparator": [
+34.8,
+182.42,
+474.31
+],
+"Sat/sector fiscal cumparator": [
+246.59,
+381.23,
+474.31
+],
+"Str fiscala cumparator": [
+404.74,
+557.85,
+474.31
+],
+"Nr fiscal cumparator": [
+49.41,
+76.89,
+462.79
+],
+"Bl fiscal cumparator": [
+97.57,
+130.07,
+462.79
+],
+"Sc fiscal cumparator": [
+151.07,
+173.53,
+462.79
+],
+"Et fiscal cumparator": [
+193.44,
+210.88,
+462.79
+],
+"Ap fiscal cumparator": [
+232.95,
+252.9,
+462.79
+],
+"Reprezentant cumparator": [
+335.4,
+493.19,
+462.79
+],
+"Serie CI reprezentant cumparator": [
+154.72,
+174.67,
+451.27
+],
+"Nr CI reprezentant cumparator": [
+190.72,
+233.04,
+451.27
+],
+"CNP reprezentant cumparator": [
+293.45,
+414.18,
+451.27
+],
+"Tel/Fax reprezentant cumparator": [
+452.56,
+557.4,
+451.27
+],
+"E-mail reprezentant cumparator": [
+65.52,
+228.26,
+439.87
+],
+"Calitate reprezentant cumparator": [
+286.77,
+557.01,
+439.87
+],
+"Marca mijlocului de transport": [
+171.53,
+321.62,
+407.47
+],
+"Tipul mijlocului de transport": [
+348.38,
+468.59,
+407.47
+],
+"Nr identificare al mijlocului de transport": [
+34.8,
+169.89,
+395.93
+],
+"Seria motorului mijlocului de transport": [
+228.44,
+273.53,
+395.93
+],
+"Capacitatea cilindrica a motorului mijlocului de transport": [
+371.43,
+401.65,
+395.93
+],
+"Greutatea maxima admisa a remorcii/semiremorcii": [
+123.97,
+146.54,
+384.41
+],
+"Nr de inmatriculare/inregistrare al mijlocului de transport": [
+313.13,
+375.53,
+384.41
+],
+"Data expirarii ITP": [
+34.8,
+92.37,
+372.89
+],
+"Seria si nr CIV": [
+294.01,
+346.48,
+372.89
+],
+"An de fabricatie": [
+423.82,
+451.3,
+372.89
+],
+"Norma euro": [
+504.86,
+519.9,
+372.89
+],
+"Data dobandirii": [
+75.68,
+125.53,
+361.37
+],
+"Actul dobandirii": [
+196.25,
+556.72,
+361.37
+],
+"Pret (cifre)": [
+147.58,
+237.47,
+341.69
+],
+"Pret (litere)": [
+288.19,
+558.24,
+341.69
+],
+"Data incheierii": [
+228.05,
+300.62,
+178.94
+],
+"Locul incheierii": [
+308.42,
+500.83,
+178.94
+],
+"Organ fiscal cumparator": [
+34.8,
+207.45,
+121.46
+],
+"CIF/Cod SIRUTA organ fiscal cumparator": [
+113.57,
+211.33,
+109.94
+],
+"Adresa organ fiscal cumparator1": [
+68.24,
+210.97,
+98.42
+],
+"Adresa organ fiscal cumparator2": [
+34.8,
+214.93,
+87.02
+],
+"Tel organ fiscal cumparator": [
+56.0,
+125.73,
+75.5
+],
+"Fax organ fiscal cumparator": [
+148.4,
+215.84,
+75.5
+],
+"E-mail organ fiscal cumparator": [
+67.19,
+211.87,
+63.98
+],
+"Nr REMTII organ fiscal cumparator": [
+90.14,
+135.08,
+52.46
+],
+"Data REMTII organ fiscal cumparator": [
+142.76,
+210.09,
+52.46
+],
+"Prenume organ fiscal cumparator": [
+426.04,
+553.28,
+87.62
+],
+"Nume organ fiscal cumparator": [
+419.94,
+552.18,
+76.22
+],
+"Functie organ fiscal cumparator": [
+420.77,
+553.01,
+64.7
+],
+"_lei": [
+240.0,
+249.96,
+341.69
+]
+}
